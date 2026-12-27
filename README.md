@@ -23,6 +23,11 @@
 ![yolo.png](yolo.png)
 ![yotld.png](yotld.png)
 
+# Font
+
+This project uses [Yusei Magic](https://github.com/tanukifont/YuseiMagic),
+licensed under the [SIL Open Font License 1.1](https://openfontlicense.org).
+
 # LICENSE
 
 These emojis are released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
