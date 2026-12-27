@@ -2,31 +2,21 @@
 
 20 emojis of tech memes.
 
-![418.png](418.png)
-![allcomp.png](allcomp.png)
-![archbtw.png](archbtw.png)
-![bksw.png](bksw.png)
-![driver.png](driver.png)
-![eee.png](eee.png)
-![force.png](force.png)
-![gnu.png](gnu.png)
-![ha.png](ha.png)
-![kiss.png](kiss.png)
-![kjgktk.png](kjgktk.png)
-![nixbtw.png](nixbtw.png)
-![pebkac.png](pebkac.png)
-![rmrf.png](rmrf.png)
-![ship-it.png](ship-it.png)
-![tldr.png](tldr.png)
-![unjs.png](unjs.png)
-![womm.png](womm.png)
-![yolo.png](yolo.png)
-![yotld.png](yotld.png)
+![20-emojis](./out.PNG)
 
 # Font
 
 This project uses [Yusei Magic](https://github.com/tanukifont/YuseiMagic),
 licensed under the [SIL Open Font License 1.1](https://openfontlicense.org).
+
+# MY NOTES
+
+ready header iamge.
+
+```
+magick *.png -compose Copy -bordercolor '#222' -border 2 miff:- |
+       magick montage - -tile 5x -geometry +0+0 -background none out.PNG
+```
 
 # LICENSE
 
